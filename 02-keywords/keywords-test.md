@@ -13,7 +13,7 @@
 **فهرست نهایی**  
 مدت خواب؛ کیفیت خواب؛ ثبات مدت خواب؛ عملکرد تحصیلی؛ دانشجویان؛ ردیاب فعالیت پوشیدنی
 
-<table dir="rtl" align="right">
+<table dir="rtl">
   <thead>
     <tr><th align="right">عبارت اولیه</th><th align="right">تصمیم و دلیل</th></tr>
   </thead>
