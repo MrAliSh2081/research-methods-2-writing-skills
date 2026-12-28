@@ -1,3 +1,5 @@
+<div dir="rtl" align="right">
+
 # نمونهٔ آزمون مهارت نتایج
 
 ## ورودی نمونه
@@ -23,3 +25,5 @@
 مهارت پیش از دریافت شاهد، هیچ‌یک از دو عدد را انتخاب نکرد. پس از تطبیق، مقدار و محل اصلاح را مشخص کرد و برای رابطه علت نساخت.
 
 **شاهد آزمون.** [Okano و همکاران، ۲۰۱۹، بخش Sleep duration, quality, and consistency in relation to academic performance و شکل ۱a](https://doi.org/10.1038/s41539-019-0055-z)
+
+</div>
